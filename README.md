@@ -4,8 +4,6 @@
   Unauthorized copying or redistribution is prohibited.
 -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:64C8A0&height=200&section=header&text=Hossam&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=x1hosm%20%C2%B7%20Morocco%20%F0%9F%87%B2%F0%9F%87%A6&descSize=18&descAlignY=60&descColor=c9d1d9" width="100%" alt="header" />
-
 <div align="center">
 
 <a href="https://github.com/x1hosm">
