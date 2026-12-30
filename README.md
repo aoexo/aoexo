@@ -6,12 +6,6 @@
 
 <div align="center">
 
-<a href="https://github.com/x1hosm">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=64C8A0&center=true&vCenter=true&width=620&lines=From+web+apps+to+kernel+drivers;I+build+things+because+I+love+it;Next.js+%C2%B7+Python+%C2%B7+C%2B%2B+%C2%B7+C%23" alt="Typing SVG" />
-</a>
-
-<br/>
-
 <img src="https://komarev.com/ghpvc/?username=x1hosm&label=Profile%20Views&color=64C8A0&style=flat-square&labelColor=161b22" alt="Profile Views" />
 <img src="https://img.shields.io/github/followers/x1hosm?label=Followers&style=flat-square&color=64C8A0&labelColor=161b22" alt="Followers" />
 
