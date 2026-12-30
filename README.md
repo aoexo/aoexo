@@ -4,15 +4,6 @@
   Unauthorized copying or redistribution is prohibited.
 -->
 
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=x1hosm&label=Profile%20Views&color=64C8A0&style=flat-square&labelColor=161b22" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/x1hosm?label=Followers&style=flat-square&color=64C8A0&labelColor=161b22" alt="Followers" />
-
-</div>
-
-<br/>
-
 ## 👨‍💻 About me
 
 Just a guy from Morocco who fell in love with building things.
